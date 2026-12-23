@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.4](https://github.com/Poliklot/ya-invisible-captcha-client/compare/ya-invisible-captcha-client-v1.2.3...ya-invisible-captcha-client-v1.2.4) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps-dev:** исправлены зависимости тестов ([#55](https://github.com/Poliklot/ya-invisible-captcha-client/issues/55)) ([0082324](https://github.com/Poliklot/ya-invisible-captcha-client/commit/00823240948b3069b1eeccfeaf4be5f31b49814c))
+
 ## [1.2.3](https://github.com/Poliklot/ya-invisible-captcha-client/compare/ya-invisible-captcha-client-v1.2.2...ya-invisible-captcha-client-v1.2.3) (2026-08-03)
 
 
