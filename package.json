@@ -60,6 +60,7 @@
 	"devDependencies": {
 		"@babel/preset-env": "^7.29.7",
 		"@eslint/js": "^10.0.1",
+		"@jest/environment-jsdom-abstract": "^30.5.2",
 		"@rollup/plugin-babel": "^7.1.0",
 		"@rollup/plugin-commonjs": "^29.0.3",
 		"@rollup/plugin-json": "^6.1.0",
@@ -78,7 +79,7 @@
 		"globals": "^17.12.0",
 		"inquirer": "^16.0.1",
 		"jest": "^30.5.2",
-		"jest-environment-jsdom": "^30.5.2",
+		"jsdom": "^28.0.0",
 		"ora": "^10.0.0",
 		"postcss-preset-env": "^11.5.4",
 		"prettier": "^3.9.9",
@@ -96,18 +97,18 @@
 	},
 	"overrides": {
 		"@jest/reporters": {
-			"glob": "14.0.2"
+			"glob": "14.0.6"
 		},
 		"jest-config": {
-			"glob": "14.0.2"
+			"glob": "14.0.6"
 		},
 		"jest-runtime": {
-			"glob": "14.0.2"
+			"glob": "14.0.6"
 		},
 		"test-exclude": {
 			".": "8.0.0",
-			"glob": "14.0.2",
-			"minimatch": "11.0.8"
+			"glob": "14.0.6",
+			"minimatch": "11.0.10"
 		}
 	}
 }
